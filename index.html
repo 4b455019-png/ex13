@@ -1,32 +1,122 @@
 <!DOCTYPE html>
 <html>
 <head>
+<meta charset="UTF-8">
+<title>白銀之城問答</title>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script> 
 $(document).ready(function(){
-  $("#flip").click(function(){
-    $("#panel").slideToggle("slow");
+  $("#q1").click(function(){
+    $("#a1").slideToggle("slow");
+  });
+  $("#q2").click(function(){
+    $("#a2").slideToggle("slow");
+  });
+  $("#q3").click(function(){
+    $("#a3").slideToggle("slow");
   });
 });
 </script>
 <style> 
-#panel, #flip {
-  padding: 5px;
-  text-align: center;
-  background-color: #e5eecc;
-  border: solid 1px #c3c3c3;
+/* 問題樣式 */
+.question {
+  padding: 12px 15px;
+  text-align: left;
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  font-size: 18px;
+  font-weight: bold;
+  border: solid 1px #1a252f;
+  margin-bottom: 5px;
+  cursor: pointer;
+  border-radius: 5px;
 }
 
-#panel {
-  padding: 50px;
+/* 答案樣式 */
+.answer {
+  padding: 20px 30px;
+  background-color: #f8f1e3;
+  color: #333;
+  font-size: 15px;
+  border: solid 1px #d4c4a8;
   display: none;
+  margin-bottom: 15px;
+  border-radius: 0 0 5px 5px;
+  line-height: 1.7;
+}
+
+/* 引用樣式（預設） */
+.answer blockquote {
+  margin: 10px 0 10px 20px;
+  padding: 10px 15px;
+  border-left: 4px solid #c0392b;
+  background-color: #fff;
+  font-style: italic;
+  color: #555;
+}
+
+/* 第一題引用：置中 */
+#a1 blockquote {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 90%;
+}
+
+/* 第三題引用：靠右對齊 */
+#a3 blockquote {
+  text-align: right;
+  margin-left: auto;
+  margin-right: 0;
+  max-width: 90%;
+}
+
+/* 頁尾樣式 */
+footer {
+  margin-top: 40px;
+  padding: 15px;
+  text-align: center;
+  background-color: #ecf0f1;
+  border-top: 2px solid #bdc3c7;
+  font-size: 14px;
+  color: #2c3e50;
 }
 </style>
 </head>
 <body>
- 
-<div id="flip">Click to slide the panel down or up</div>
-<div id="panel">Hello world!</div>
+
+<h2 style="text-align:center; color:#2c3e50;">《白銀之城》問答</h2>
+
+<!-- 問題 1 -->
+<div id="q1" class="question">Q1. 《白銀之城》的故事舞台是什麼樣的城市？</div>
+<div id="a1" class="answer">
+  答案：故事發生在一座融合維多利亞時代美學與蒸汽龐克風格的架空都市「白銀城」。這座城市依靠神秘物質「液態白銀」（液銀）快速發展，表面繁華卻潛藏著陰謀與秘密。
+  <blockquote>
+    「繁華的表象之下，潛藏著各方勢力為資源角力的黑暗真相。」
+  </blockquote>
+</div>
+
+<!-- 問題 2 -->
+<div id="q2" class="question">Q2. 玩家在遊戲中扮演什麼角色？主要玩法有哪些？</div>
+<div id="a2" class="answer">
+  答案：玩家扮演一名偵探，與不同背景的夥伴合作，在白銀城中調查案件、蒐集線索並進行推理。遊戲結合了大世界探索、偵探推理解謎，以及即時切換角色的動作戰鬥系統。
+  <blockquote>
+    「觀察、潛入、整理線索板，逐步拼湊事件原貌，才是真正的偵探之道。」
+  </blockquote>
+</div>
+
+<!-- 問題 3 -->
+<div id="q3" class="question">Q3. 遊戲中的「啟示」是什麼？要如何獲得？</div>
+<div id="a3" class="answer">
+  答案：「啟示」是角色的第5格裝備（四件行裝之外），每位角色可裝備1本，目前共有29種。前期可從「階段計畫」獲得基礎啟示，正式刷取則需解鎖「希爾伯特旅館」，達到聲望26級並完成第三幕第二節〈信任〉後即可指定刷取。
+  <blockquote>
+    「希爾伯特旅館是刷取高星啟示與附記素材的主要來源。」
+  </blockquote>
+</div>
+
+<footer>
+  學號：4B455019　姓名：李宜潔
+</footer>
 
 </body>
 </html>
